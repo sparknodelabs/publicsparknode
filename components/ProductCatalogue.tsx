@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { clsx } from "clsx";
 import { ProductCard } from "@/components/ProductCard";
+import { CategoryArt } from "@/components/illustrations/CategoryArt";
 import type { Accent } from "@/components/ui/Tag";
 import productCategories from "@/data/products.json";
 
@@ -51,8 +52,15 @@ export function ProductCatalogue() {
       <div className="mt-10 space-y-14">
         {visibleCategories.map((category) => (
           <section key={category.id} id={category.id}>
-            <h2 className="font-display text-2xl font-bold text-navy">{category.name}</h2>
-            <p className="mt-1 max-w-2xl text-sm text-foreground/60">{category.description}</p>
+            <div className="flex flex-col gap-5 sm:flex-row sm:items-center">
+              <div className="h-28 w-36 shrink-0 overflow-hidden rounded-2xl border border-border">
+                <CategoryArt category={category.id} className="h-full w-full" />
+              </div>
+              <div>
+                <h2 className="font-display text-2xl font-bold text-navy">{category.name}</h2>
+                <p className="mt-1 max-w-2xl text-sm text-foreground/60">{category.description}</p>
+              </div>
+            </div>
 
             <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {category.items.map((item) => (
@@ -62,6 +70,7 @@ export function ProductCatalogue() {
                   spec={item.spec}
                   price={item.price}
                   accent={category.accent}
+                  categoryId={category.id}
                   categoryLabel={category.name}
                 />
               ))}
