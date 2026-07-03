@@ -1,0 +1,30 @@
+{
+  "legalName": "Durga Holographics Private Limited",
+  "shortName": "DHPL",
+  "tagline": "Precision Holograms & Security Labels, Manufactured for Trust",
+  "gst": "07AACCD0283F1Z0",
+  "cin": "U22219DL2004PTC128972",
+  "yearsInBusiness": "20+",
+  "employeeRange": "Up to 10",
+  "annualTurnover": "₹1.5 - 5 Crore",
+  "responseRate": "85%",
+  "address": {
+    "line1": "New Delhi",
+    "state": "Delhi",
+    "country": "India"
+  },
+  "contact": {
+    "phoneDisplay": "080-4782-7736",
+    "phoneRaw": "918047827736",
+    "whatsappRaw": "918047827736",
+    "email": "info@hologrammanufacturer.in",
+    "note": "Phone is the number listed on the IndiaMART storefront (may be a call-tracking number). WhatsApp number and email are placeholders — confirm both before launch."
+  },
+  "mission": "For two decades, DHPL has been engineering tamper-evident holograms, security labels and private-label packaging solutions that help FMCG, pharmaceutical and cosmetics brands protect their products and their customers from counterfeiting.",
+  "highlights": [
+    "In-house hologram origination & embossing",
+    "Tamper-evident & void security features",
+    "Custom private labeling for cosmetics & beverages",
+    "GST & CIN registered private limited company"
+  ]
+}

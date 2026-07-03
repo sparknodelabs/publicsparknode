@@ -1,0 +1,168 @@
+[
+  {
+    "id": "security-holograms",
+    "name": "Security Holograms",
+    "accent": "navy",
+    "description": "Tamper-evident, void-on-removal holograms engineered to protect brands from counterfeiting.",
+    "items": [
+      {
+        "id": "tamper-evident-hologram",
+        "name": "Tamper Evident Security Hologram",
+        "spec": "Void/destructible film, custom shapes",
+        "price": "₹0.50 - ₹3 / piece"
+      },
+      {
+        "id": "3d-security-hologram",
+        "name": "3D Security Hologram Sticker",
+        "spec": "Multi-layer 3D effect, serialized numbering available",
+        "price": "₹1 - ₹5 / piece"
+      },
+      {
+        "id": "hot-stamping-foil-hologram",
+        "name": "Hologram Hot Stamping Foil",
+        "spec": "Roll form, for on-product embossing",
+        "price": "₹2 - ₹8 / meter"
+      }
+    ]
+  },
+  {
+    "id": "hologram-stickers",
+    "name": "Hologram Stickers & Labels",
+    "accent": "orange",
+    "description": "2D/3D hologram stickers for branding, authentication and promotional use.",
+    "items": [
+      {
+        "id": "2d-3d-hologram-sticker",
+        "name": "2D/3D Hologram Sticker",
+        "spec": "Custom logo, size & shape",
+        "price": "₹0.30 - ₹2 / piece"
+      },
+      {
+        "id": "void-hologram-label",
+        "name": "Void Hologram Label",
+        "spec": "Leaves 'VOID' pattern on tamper",
+        "price": "₹0.50 - ₹2.5 / piece"
+      },
+      {
+        "id": "holographic-destructible-vinyl",
+        "name": "Destructible Vinyl Hologram Label",
+        "spec": "Brittle film, breaks on removal attempt",
+        "price": "₹0.40 - ₹2 / piece"
+      }
+    ]
+  },
+  {
+    "id": "cosmetic-labels",
+    "name": "Cosmetic Labels",
+    "accent": "green",
+    "description": "Premium adhesive labels designed for cosmetics, skincare and personal-care packaging.",
+    "items": [
+      {
+        "id": "cosmetic-adhesive-label",
+        "name": "Cosmetic Product Adhesive Label",
+        "spec": "Gloss/matte lamination, custom die-cut",
+        "price": "₹0.20 - ₹3 / piece"
+      },
+      {
+        "id": "metallic-foil-cosmetic-label",
+        "name": "Metallic Foil Cosmetic Label",
+        "spec": "Gold/silver foil stamped finish",
+        "price": "₹0.50 - ₹4 / piece"
+      }
+    ]
+  },
+  {
+    "id": "private-labeling",
+    "name": "Private Labeling Services",
+    "accent": "yellow",
+    "description": "End-to-end private label design and printing for cosmetics and beverage brands.",
+    "items": [
+      {
+        "id": "private-label-cosmetics",
+        "name": "Private Label - Cosmetics Packaging",
+        "spec": "Custom artwork, brand-owned SKUs",
+        "price": "Quote on request"
+      },
+      {
+        "id": "private-label-beverages",
+        "name": "Private Label - Beverage Labels",
+        "spec": "Water/beverage bottle wraparound labels",
+        "price": "Quote on request"
+      }
+    ]
+  },
+  {
+    "id": "scratch-cards",
+    "name": "Scratch Cards",
+    "accent": "orange",
+    "description": "Scratch-off cards for promotions, recharge, and prize/coupon campaigns.",
+    "items": [
+      {
+        "id": "promotional-scratch-card",
+        "name": "Promotional Scratch Card",
+        "spec": "Custom print, silver/black scratch panel",
+        "price": "₹0.50 - ₹2 / piece"
+      },
+      {
+        "id": "recharge-scratch-card",
+        "name": "Recharge & Coupon Scratch Card",
+        "spec": "Sequential coding available",
+        "price": "₹0.40 - ₹1.5 / piece"
+      }
+    ]
+  },
+  {
+    "id": "adhesive-labels",
+    "name": "Adhesive Labels",
+    "accent": "green",
+    "description": "General-purpose adhesive labels for FMCG, pharma and industrial applications.",
+    "items": [
+      {
+        "id": "barcode-adhesive-label",
+        "name": "Barcode Adhesive Label",
+        "spec": "Thermal/offset print, roll form",
+        "price": "₹0.10 - ₹1 / piece"
+      },
+      {
+        "id": "pharma-adhesive-label",
+        "name": "Pharmaceutical Adhesive Label",
+        "spec": "Tamper-proof, batch/expiry printable",
+        "price": "₹0.15 - ₹1.5 / piece"
+      }
+    ]
+  },
+  {
+    "id": "holographic-pouches",
+    "name": "Holographic Pouches & Packaging",
+    "accent": "navy",
+    "description": "Metallized and holographic laminate pouches for FMCG and food packaging.",
+    "items": [
+      {
+        "id": "holographic-laminate-pouch",
+        "name": "Holographic Laminate Pouch",
+        "spec": "Custom print, heat-sealable",
+        "price": "₹1 - ₹6 / piece"
+      }
+    ]
+  },
+  {
+    "id": "custom-holograms",
+    "name": "Custom & Promotional Holograms",
+    "accent": "yellow",
+    "description": "Bespoke hologram design for corporate branding, ID cards and certificates.",
+    "items": [
+      {
+        "id": "id-card-hologram",
+        "name": "ID Card Security Hologram Overlay",
+        "spec": "Self-adhesive, fits standard ID card size",
+        "price": "₹0.50 - ₹3 / piece"
+      },
+      {
+        "id": "certificate-hologram-seal",
+        "name": "Certificate Hologram Seal",
+        "spec": "Round/custom shape, embossed emblem",
+        "price": "₹0.30 - ₹2 / piece"
+      }
+    ]
+  }
+]
