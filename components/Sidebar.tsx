@@ -13,7 +13,10 @@ export function Sidebar() {
 
   return (
     <aside className="hidden lg:flex lg:fixed lg:inset-y-0 lg:left-0 lg:w-64 lg:flex-col lg:z-40 bg-navy-dark text-white">
-      <div className="flex flex-col items-center gap-3 border-b border-white/10 px-6 py-8">
+      <Link
+        href="/"
+        className="flex flex-col items-center gap-3 border-b border-white/10 px-6 py-8 transition-opacity hover:opacity-80"
+      >
         <div className="rounded-2xl bg-white p-3 shadow-md">
           <Image src="/logo.jpg" alt={`${company.shortName} logo`} width={72} height={72} className="rounded-lg" />
         </div>
@@ -22,7 +25,7 @@ export function Sidebar() {
             {company.legalName}
           </p>
         </div>
-      </div>
+      </Link>
 
       <nav className="flex flex-1 flex-col gap-1 px-4 py-6">
         {navItems.map((item) => {
